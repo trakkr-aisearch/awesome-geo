@@ -119,6 +119,7 @@ A technical audit, a sampled AI answer, and a visibility score measure different
 - [Can AI Bots Read My Site?](https://mydentify.com/tools/ai-crawler-access-checker) - Free crawler-access checker separating search, user retrieval, and training; reports robots rules, directives, and user-agent probes.
 - [Forzeo AI Visibility Checker](https://forzeo.com/tools/ai-visibility-checker) - Free checker for crawler access, structured data, llms.txt, and AI readability.
 - [GrowRanko AI Search Visibility Checker](https://growranko.com/tools/ai-search-visibility) - Free URL checker for AI crawler access, llms.txt, schema, and content structure.
+- [Ignored by AI](https://ignoredby.ai) - Free check of whether ChatGPT, Claude and Gemini name a local business when customers ask for a provider.
 - [Loamly AI Visibility Checker](https://www.loamly.ai/check) - Free report that checks brand visibility across ChatGPT, Claude, Perplexity, and Gemini.
 - [PromptRush AI Visibility Checker](https://www.promptrush.ai/free-ai-visibility-checker/) - Free checker for brand or domain visibility across AI answer engines.
 - [Scrunch Brand Audit](https://scrunch.com/brand-audit) - Free brand audit for AI visibility metrics and competitive analysis.
