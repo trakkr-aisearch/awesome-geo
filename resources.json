@@ -267,6 +267,11 @@
           "description": "Free URL checker for AI crawler access, llms.txt, schema, and content structure."
         },
         {
+          "name": "Ignored by AI",
+          "url": "https://ignoredby.ai",
+          "description": "Free check of whether ChatGPT, Claude and Gemini name a local business when customers ask for a provider."
+        },
+        {
           "name": "Loamly AI Visibility Checker",
           "url": "https://www.loamly.ai/check",
           "description": "Free report that checks brand visibility across ChatGPT, Claude, Perplexity, and Gemini."
