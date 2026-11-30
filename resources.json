@@ -120,6 +120,11 @@
           "description": "AI visibility tool for tracking brand mentions, sentiment, and citations."
         },
         {
+          "name": "HumanShot GEO Probe",
+          "url": "https://humanshot.dev/",
+          "description": "REST API for collecting ChatGPT web search answers and available citations from Seoul, Tokyo, or Oregon, at 0.06 USDC per search via x402 on Solana."
+        },
+        {
           "name": "Knowatoa",
           "url": "https://knowatoa.com/",
           "description": "AI visibility platform for prompt tracking and competitive monitoring."
