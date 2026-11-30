@@ -84,6 +84,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 - [GetMint](https://getmint.ai/) - Platform for monitoring and improving how brands appear in AI search responses.
 - [Goodie](https://higoodie.com/) - AI search visibility platform for answer monitoring and action planning.
 - [Hall](https://usehall.com/) - AI visibility tool for tracking brand mentions, sentiment, and citations.
+- [HumanShot GEO Probe](https://humanshot.dev/) - REST API for collecting ChatGPT web search answers and available citations from Seoul, Tokyo, or Oregon, at 0.06 USDC per search via x402 on Solana.
 - [Knowatoa](https://knowatoa.com/) - AI visibility platform for prompt tracking and competitive monitoring.
 - [LLMrefs](https://llmrefs.com/) - Tool for monitoring which pages and domains LLMs reference across prompts.
 - [Lumar AI Visibility](https://www.lumar.io/ai-visibility-tracking-lumar/) - Lumar product for tracking AI brand visibility, citations, sentiment, and technical content gaps.
