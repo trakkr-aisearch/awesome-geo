@@ -252,6 +252,7 @@ A proposed format for making selected content available to LLM tools. A valid fi
 
 ## Newsletters
 
+- [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) - LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 - [Ahrefs Digest](https://ahrefs.com/newsletter) - Newsletter from Ahrefs covering SEO, AI search, content, and analytics research.
 - [Growth Memo](https://www.growth-memo.com/) - Kevin Indig's newsletter on organic growth, search, and AI-mediated discovery.
 - [Marketing Brew](https://www.marketingbrew.com/subscribe) - Newsletter covering marketing strategy, media, search, and AI trends.
@@ -274,6 +275,7 @@ A proposed format for making selected content available to LLM tools. A valid fi
 - [Indie Hackers](https://www.indiehackers.com/) - Founder community where AI search, product discovery, and distribution tactics are discussed.
 - [Online Geniuses](https://onlinegeniuses.com/) - Digital marketing Slack community with SEO, content, and analytics channels.
 - [Product Marketing Alliance](https://www.productmarketingalliance.com/join-slack/) - Product marketing community with positioning, category, and go-to-market discussions.
+- [The GEO Community](https://thegeocommunity.com/) - Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 - [Traffic Think Tank](https://trafficthinktank.com/) - SEO community with training, Slack discussion, and practitioner resources.
 - [Women in Tech SEO](https://www.womenintechseo.com/) - Community for technical SEO practitioners with events, resources, and peer discussion.
 

@@ -859,6 +859,11 @@
       "title": "Newsletters",
       "resources": [
         {
+          "name": "AI Search Signals Newsletter",
+          "url": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464",
+          "description": "LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources."
+        },
+        {
           "name": "Ahrefs Digest",
           "url": "https://ahrefs.com/newsletter",
           "description": "Newsletter from Ahrefs covering SEO, AI search, content, and analytics research."
@@ -958,6 +963,11 @@
           "name": "Product Marketing Alliance",
           "url": "https://www.productmarketingalliance.com/join-slack/",
           "description": "Product marketing community with positioning, category, and go-to-market discussions."
+        },
+        {
+          "name": "The GEO Community",
+          "url": "https://thegeocommunity.com/",
+          "description": "Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments."
         },
         {
           "name": "Traffic Think Tank",
