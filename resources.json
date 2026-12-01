@@ -100,6 +100,11 @@
           "description": "Platform for AI brand monitoring, prompt analysis, and GEO workflows."
         },
         {
+          "name": "Fenn.sh",
+          "url": "https://fenn.sh/",
+          "description": "AI visibility tool for local and service businesses that checks buyer-style prompts across major AI assistants and drafts site fixes and new pages."
+        },
+        {
           "name": "Gauge",
           "url": "https://www.withgauge.com/",
           "description": "AI search analytics platform for tracking brand and competitor visibility."
