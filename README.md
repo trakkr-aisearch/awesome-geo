@@ -80,6 +80,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 - [Bluefish AI](https://www.bluefishai.com/) - Platform for measuring brand presence and recommendations in AI-generated answers.
 - [Brandlight](https://www.brandlight.ai/) - AI visibility platform for brand monitoring, competitor comparison, and response analysis.
 - [Evertune](https://www.evertune.ai/) - Platform for AI brand monitoring, prompt analysis, and GEO workflows.
+- [Fenn.sh](https://fenn.sh/) - AI visibility tool for local and service businesses that checks buyer-style prompts across major AI assistants and drafts site fixes and new pages.
 - [Gauge](https://www.withgauge.com/) - AI search analytics platform for tracking brand and competitor visibility.
 - [GetMint](https://getmint.ai/) - Platform for monitoring and improving how brands appear in AI search responses.
 - [Goodie](https://higoodie.com/) - AI search visibility platform for answer monitoring and action planning.
