@@ -368,6 +368,11 @@
           "description": "Hallucination corpus for evaluating retrieval-augmented generation responses."
         },
         {
+          "name": "SearchVitals AI Crawler robots.txt Policies",
+          "url": "https://searchvitals.com/research/ai-crawler-access-benchmark-2026",
+          "description": "November 2026 dataset of published robots.txt policies from a 1,000-domain sample, with downloadable data and an offline reproduction script."
+        },
+        {
           "name": "TREC Deep Learning Track",
           "url": "https://microsoft.github.io/msmarco/TREC-Deep-Learning",
           "description": "Shared task benchmark for passage and document ranking."
