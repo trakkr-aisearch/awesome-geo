@@ -216,6 +216,11 @@
           "description": "Open-source project for logging and analyzing citations returned by LLMs."
         },
         {
+          "name": "OpenGEO",
+          "url": "https://github.com/cooleryu/opengeo",
+          "description": "Local-first MIT workbench (Node.js 24 and SQLite) that captures live ChatGPT and Google AI Overview answers in a browser session, separates brand mentions from site citations, and drafts before/after page diffs; free, no account required, uses your own LLM API key for analysis and drafting."
+        },
+        {
           "name": "Prerender Buddy MCP",
           "url": "https://github.com/kopachlager/prerenderbuddy-mcp",
           "description": "Open-source MCP tools for comparing HTTP user-agent responses and inspecting crawler-facing HTML; does not execute JavaScript."
