@@ -141,6 +141,7 @@ A technical audit, a sampled AI answer, and a visibility score measure different
 - [Natural Questions](https://ai.google.com/research/NaturalQuestions) - Google dataset of real search queries and answers used in retrieval and QA research.
 - [QAMPARI](https://samsam3232.github.io/qampari/) - Open-domain QA benchmark for list answers and citation-aware generation.
 - [RAGTruth](https://github.com/ParticleMedia/RAGTruth) - Hallucination corpus for evaluating retrieval-augmented generation responses.
+- [SearchVitals AI Crawler robots.txt Policies](https://searchvitals.com/research/ai-crawler-access-benchmark-2026) - November 2026 dataset of published robots.txt policies from a 1,000-domain sample, with downloadable data and an offline reproduction script.
 - [TREC Deep Learning Track](https://microsoft.github.io/msmarco/TREC-Deep-Learning) - Shared task benchmark for passage and document ranking.
 - [TruthfulQA](https://github.com/sylinrl/TruthfulQA) - Benchmark for measuring whether language models produce truthful answers.
 
