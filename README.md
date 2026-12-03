@@ -95,6 +95,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 - [Scrunch](https://scrunch.com/) - AI customer experience platform with monitoring, citation, agent traffic, and AI search insight features.
 - [Semrush AI Visibility](https://www.semrush.com/features/) - Semrush toolkit for tracking AI visibility, prompts, citations, and related SEO metrics.
 - [Similarweb AI Brand Visibility](https://aisearch.similarweb.com/ai-brand-visibility/) - Similarweb tool for checking how brands appear in AI-generated answers.
+- [Sysenko](https://sysenko.com/) - Logged, independent measurement of what ChatGPT, Google AI Overviews and AI Mode answer to fixed Dutch questions (browser and API); public method.
 - [Writesonic GEO](https://writesonic.com/) - Content and AI search platform with GEO tracking and optimization workflows.
 - [ZipTie](https://ziptie.dev/) - Platform for AI search visibility, citation tracking, and technical readiness checks.
 

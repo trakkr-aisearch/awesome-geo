@@ -175,6 +175,11 @@
           "description": "Similarweb tool for checking how brands appear in AI-generated answers."
         },
         {
+          "name": "Sysenko",
+          "url": "https://sysenko.com/",
+          "description": "Logged, independent measurement of what ChatGPT, Google AI Overviews and AI Mode answer to fixed Dutch questions (browser and API); public method."
+        },
+        {
           "name": "Writesonic GEO",
           "url": "https://writesonic.com/",
           "description": "Content and AI search platform with GEO tracking and optimization workflows."
