@@ -191,6 +191,11 @@
       "title": "Tools (Open Source and Free)",
       "resources": [
         {
+          "name": "Akii: SEO & AI Search Optimizer",
+          "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+          "description": "MIT-licensed plugin for technical website audits, structured data and content planning that requires a working Claude Code setup."
+        },
+        {
           "name": "Ansvisor",
           "url": "https://github.com/ansvisor/ansvisor",
           "description": "Open-source answer engine visibility tracker for monitoring brand mentions across prompts."
