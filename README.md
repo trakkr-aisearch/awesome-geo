@@ -100,6 +100,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 
 ## Tools (Open Source and Free)
 
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed plugin for technical website audits, structured data and content planning that requires a working Claude Code setup.
 - [Ansvisor](https://github.com/ansvisor/ansvisor) - Open-source answer engine visibility tracker for monitoring brand mentions across prompts.
 - [BridgeToAgent llms.txt Validator](https://github.com/BridgeToAgent/llms-txt-validator) - Open-source validator for checking llms.txt files from the command line or web.
 - [GeoStorm](https://github.com/geostorm-ai/geostorm) - Open-source GEO tracker for running prompts and analyzing AI answer visibility.
