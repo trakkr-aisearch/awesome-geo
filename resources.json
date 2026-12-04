@@ -216,6 +216,11 @@
           "description": "Open-source project for logging and analyzing citations returned by LLMs."
         },
         {
+          "name": "OpenGEO",
+          "url": "https://github.com/vizibleai/opengeo",
+          "description": "MIT-licensed Claude Code plugin that collects AI answers to buyer questions (Claude by script, other engines by paste), records the searches Claude runs behind each answer, and diagnoses whether the brand was not crawlable, not found, not cited, not lifted or not recommended; free, no account or API key, runs on the user's Claude plan."
+        },
+        {
           "name": "Prerender Buddy MCP",
           "url": "https://github.com/kopachlager/prerenderbuddy-mcp",
           "description": "Open-source MCP tools for comparing HTTP user-agent responses and inspecting crawler-facing HTML; does not execute JavaScript."
