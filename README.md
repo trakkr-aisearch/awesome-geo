@@ -105,6 +105,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 - [GeoStorm](https://github.com/geostorm-ai/geostorm) - Open-source GEO tracker for running prompts and analyzing AI answer visibility.
 - [OneGlanse](https://github.com/aryamantodkar/oneglanse) - Self-hostable AI visibility tracker for ChatGPT, Gemini, Claude, Perplexity, and Google AI Overview.
 - [OpenCite](https://github.com/smartaces/opencite) - Open-source project for logging and analyzing citations returned by LLMs.
+- [OpenGEO](https://github.com/vizibleai/opengeo) - MIT-licensed Claude Code plugin that collects AI answers to buyer questions (Claude by script, other engines by paste), records the searches Claude runs behind each answer, and diagnoses whether the brand was not crawlable, not found, not cited, not lifted or not recommended; free, no account or API key, runs on the user's Claude plan.
 - [Prerender Buddy MCP](https://github.com/kopachlager/prerenderbuddy-mcp) - Open-source MCP tools for comparing HTTP user-agent responses and inspecting crawler-facing HTML; does not execute JavaScript.
 - [Prompt Clarity](https://github.com/promptclarity/promptclarity) - Open-source tool for tracking brand visibility in LLM responses with user-supplied API keys.
 - [Schema Markup Validator](https://validator.schema.org/) - Free validator for checking schema.org structured data.
