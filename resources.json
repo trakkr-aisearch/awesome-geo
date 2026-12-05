@@ -257,6 +257,11 @@
           "description": "Free crawler-access checker separating search, user retrieval, and training; reports robots rules, directives, and user-agent probes."
         },
         {
+          "name": "CitedPulse AI Visibility & Dual Rank Checker",
+          "url": "https://citedpulse.com/",
+          "description": "Free no-signup AI visibility audit (5 buyer prompts across Perplexity and Gemini, plus dual Google Top 30 vs AI rank check and robots.txt/SSR/JSON-LD/llms.txt technical check; no account or API key required)."
+        },
+        {
           "name": "Forzeo AI Visibility Checker",
           "url": "https://forzeo.com/tools/ai-visibility-checker",
           "description": "Free checker for crawler access, structured data, llms.txt, and AI readability."
