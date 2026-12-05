@@ -117,6 +117,7 @@ A technical audit, a sampled AI answer, and a visibility score measure different
 - [AEOProof AEO Checker](https://aeoproof.com/tools/ai-search-visibility-checker) - Free scan for AI-search readiness across structure, entities, schema, and trust signals.
 - [AIclicks GEO Visibility Checker](https://aiclicks.io/tools/ai-visibility-checker) - Free GEO audit for checking brand and domain visibility signals.
 - [Can AI Bots Read My Site?](https://mydentify.com/tools/ai-crawler-access-checker) - Free crawler-access checker separating search, user retrieval, and training; reports robots rules, directives, and user-agent probes.
+- [CitedPulse AI Visibility & Dual Rank Checker](https://citedpulse.com/) - Free no-signup AI visibility audit (5 buyer prompts across Perplexity and Gemini, plus dual Google Top 30 vs AI rank check and robots.txt/SSR/JSON-LD/llms.txt technical check; no account or API key required).
 - [Forzeo AI Visibility Checker](https://forzeo.com/tools/ai-visibility-checker) - Free checker for crawler access, structured data, llms.txt, and AI readability.
 - [GrowRanko AI Search Visibility Checker](https://growranko.com/tools/ai-search-visibility) - Free URL checker for AI crawler access, llms.txt, schema, and content structure.
 - [Loamly AI Visibility Checker](https://www.loamly.ai/check) - Free report that checks brand visibility across ChatGPT, Claude, Perplexity, and Gemini.
