@@ -762,6 +762,11 @@
           "description": "Peec AI analysis of self-promotional listicles across AI citations."
         },
         {
+          "name": "Six AIs, 20 Paris Arrondissements: Who Do They Recommend?",
+          "url": "https://www.klarr.net/actualites/en/ai-study-best-restaurant-paris-arrondissements",
+          "description": "Klarr study, dated 4 October 2026, of 120 answers from six AI assistants to \"best restaurant\" questions for each Paris arrondissement, checking whether the first restaurant named was open and at the stated address; states its method and limits."
+        },
+        {
           "name": "The Competition for Brand Visibility Has Moved to AI Search",
           "url": "https://martech.org/the-competition-for-brand-visibility-has-moved-to-ai-search/",
           "description": "MarTech article on AI search visibility metrics and planning."
