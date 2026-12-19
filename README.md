@@ -233,6 +233,7 @@ A proposed format for making selected content available to LLM tools. A valid fi
 - [The State of AI Search 2026](https://www.muratulusoy.de/en/research/state-of-ai-search-2026.html) - Independent report on brand visibility across six generative systems.
 - [What Is AI Visibility?](https://www.similarweb.com/blog/marketing/geo/what-is-ai-visibility/) - Similarweb guide to AI visibility dimensions, measurement, and citation quality.
 - [What Does a Good Citation Rate Look Like?](https://peec.ai/blog/citation-rate-benckmarks-from-over-1-million-citations) - Peec AI benchmark analysis of citation rates across AI search responses.
+- [What Is llms.txt, and Does a Small Business Need One?](https://vocariai.com/guides/what-is-llms-txt/) - Plain-English guide for small-business owners to what an llms.txt file is and why it is optional, noting that no major AI assistant has said it relies on the file.
 - [Your AI Search Citation Questions, Answered](https://scrunch.com/blog/ai-search-citation-questions-answered) - Scrunch guide to AI search citation tracking and citation strategy.
 
 ## Podcasts and Videos

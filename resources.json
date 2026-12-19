@@ -782,6 +782,11 @@
           "description": "Peec AI benchmark analysis of citation rates across AI search responses."
         },
         {
+          "name": "What Is llms.txt, and Does a Small Business Need One?",
+          "url": "https://vocariai.com/guides/what-is-llms-txt/",
+          "description": "Plain-English guide for small-business owners to what an llms.txt file is and why it is optional, noting that no major AI assistant has said it relies on the file."
+        },
+        {
           "name": "Your AI Search Citation Questions, Answered",
           "url": "https://scrunch.com/blog/ai-search-citation-questions-answered",
           "description": "Scrunch guide to AI search citation tracking and citation strategy."
