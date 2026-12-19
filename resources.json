@@ -267,6 +267,11 @@
           "description": "Free URL checker for AI crawler access, llms.txt, schema, and content structure."
         },
         {
+          "name": "Klarr AI Visibility Test for Restaurants",
+          "url": "https://www.klarr.net/test-visibilite-ia-restaurant",
+          "description": "Free French-language test that asks one AI assistant a diner-style question and shows a restaurant whether it is cited, at which position, and which restaurants are named instead; no account, but contact details are requested to deliver the result."
+        },
+        {
           "name": "Loamly AI Visibility Checker",
           "url": "https://www.loamly.ai/check",
           "description": "Free report that checks brand visibility across ChatGPT, Claude, Perplexity, and Gemini."
