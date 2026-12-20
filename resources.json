@@ -343,6 +343,11 @@
           "description": "Knowledge-intensive language task benchmark for retrieval-grounded NLP systems."
         },
         {
+          "name": "LumenGEO AI brand mentions vs. links",
+          "url": "https://lumengeo.co/research/ai-brand-mentions-vs-links#data",
+          "description": "Downloadable brand and URL tables for 20 API answers from four engines on November 9, 2026, with partial page checks."
+        },
+        {
           "name": "MIRACL",
           "url": "https://project-miracl.github.io/",
           "description": "Multilingual information retrieval benchmark that underpins HAGRID."

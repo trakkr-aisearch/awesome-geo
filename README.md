@@ -136,6 +136,7 @@ A technical audit, a sampled AI answer, and a visibility score measure different
 - [HAGRID](https://github.com/project-miracl/hagrid) - Dataset for generative information seeking with source attribution.
 - [HotpotQA](https://hotpotqa.github.io/) - Multi-hop question answering benchmark for retrieval and reasoning evaluation.
 - [KILT](https://github.com/facebookresearch/KILT) - Knowledge-intensive language task benchmark for retrieval-grounded NLP systems.
+- [LumenGEO AI brand mentions vs. links](https://lumengeo.co/research/ai-brand-mentions-vs-links#data) - Downloadable brand and URL tables for 20 API answers from four engines on November 9, 2026, with partial page checks.
 - [MIRACL](https://project-miracl.github.io/) - Multilingual information retrieval benchmark that underpins HAGRID.
 - [MS MARCO](https://microsoft.github.io/msmarco/) - Large-scale Microsoft dataset for passage ranking and question answering.
 - [Natural Questions](https://ai.google.com/research/NaturalQuestions) - Google dataset of real search queries and answers used in retrieval and QA research.
