@@ -108,6 +108,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 - [Prerender Buddy MCP](https://github.com/kopachlager/prerenderbuddy-mcp) - Open-source MCP tools for comparing HTTP user-agent responses and inspecting crawler-facing HTML; does not execute JavaScript.
 - [Prompt Clarity](https://github.com/promptclarity/promptclarity) - Open-source tool for tracking brand visibility in LLM responses with user-supplied API keys.
 - [Schema Markup Validator](https://validator.schema.org/) - Free validator for checking schema.org structured data.
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - MIT-licensed MCP server with 4 free local zero-account technical checks (16 AI crawler `robots.txt` tokens, `/llms.txt`, XML sitemap, raw SSR Meta/JSON-LD/headings) plus optional paid SupaSEO Cloud citation-tracking tools.
 - [TechnicalSEO Robots.txt Tester](https://technicalseo.com/tools/robots-txt/) - Free browser tool for testing robots.txt rules against user agents.
 
 ## Free Checkers
