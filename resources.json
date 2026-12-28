@@ -247,6 +247,11 @@
           "description": "Free scan for AI-search readiness across structure, entities, schema, and trust signals."
         },
         {
+          "name": "AI Citation Checker by SEO Mockup",
+          "url": "https://www.seomockup.site/tools/ai-citation-checker/",
+          "description": "Free, no-signup, page-type-aware readiness audit scoring 57 signals with raw evidence per check and the deciding robots.txt rule; it does not measure actual citations."
+        },
+        {
           "name": "AIclicks GEO Visibility Checker",
           "url": "https://aiclicks.io/tools/ai-visibility-checker",
           "description": "Free GEO audit for checking brand and domain visibility signals."
