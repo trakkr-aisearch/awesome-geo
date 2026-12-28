@@ -115,6 +115,7 @@ A selected reference set, not an exhaustive vendor directory. Additional tools n
 A technical audit, a sampled AI answer, and a visibility score measure different things. Check each tool's method and access requirements before interpreting its result.
 
 - [AEOProof AEO Checker](https://aeoproof.com/tools/ai-search-visibility-checker) - Free scan for AI-search readiness across structure, entities, schema, and trust signals.
+- [AI Citation Checker by SEO Mockup](https://www.seomockup.site/tools/ai-citation-checker/) - Free, no-signup, page-type-aware readiness audit scoring 57 signals with raw evidence per check and the deciding robots.txt rule; it does not measure actual citations.
 - [AIclicks GEO Visibility Checker](https://aiclicks.io/tools/ai-visibility-checker) - Free GEO audit for checking brand and domain visibility signals.
 - [Can AI Bots Read My Site?](https://mydentify.com/tools/ai-crawler-access-checker) - Free crawler-access checker separating search, user retrieval, and training; reports robots rules, directives, and user-agent probes.
 - [Forzeo AI Visibility Checker](https://forzeo.com/tools/ai-visibility-checker) - Free checker for crawler access, structured data, llms.txt, and AI readability.
