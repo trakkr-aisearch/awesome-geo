@@ -252,6 +252,11 @@
           "description": "Free GEO audit for checking brand and domain visibility signals."
         },
         {
+          "name": "AI Crawler Checker",
+          "url": "https://www.promptmarketing.com/ai-crawler-checker/",
+          "description": "Free checker comparing robots.txt rules with live responses for nine OpenAI, Anthropic and Perplexity crawlers."
+        },
+        {
           "name": "Can AI Bots Read My Site?",
           "url": "https://mydentify.com/tools/ai-crawler-access-checker",
           "description": "Free crawler-access checker separating search, user retrieval, and training; reports robots rules, directives, and user-agent probes."
