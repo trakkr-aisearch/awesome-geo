@@ -328,6 +328,11 @@
           "description": "Heterogeneous information retrieval benchmark used for retrieval and ranking evaluation."
         },
         {
+          "name": "CommerceGEO",
+          "url": "https://github.com/nickfast2025/CommerceGEO",
+          "description": "Compares recorded answers to Chinese shopping questions against product specifications and buyer constraints."
+        },
+        {
           "name": "HAGRID",
           "url": "https://github.com/project-miracl/hagrid",
           "description": "Dataset for generative information seeking with source attribution."

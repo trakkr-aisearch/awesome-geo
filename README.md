@@ -133,6 +133,7 @@ A technical audit, a sampled AI answer, and a visibility score measure different
 - [ASQA](https://github.com/google-research/language/tree/master/language/asqa) - Ambiguous question answering dataset used in attributed and citation-aware answer generation research.
 - [AttributionBench](https://github.com/OSU-NLP-Group/AttributionBench) - Benchmark for evaluating automatic attribution methods in generative search.
 - [BEIR](https://github.com/beir-cellar/beir) - Heterogeneous information retrieval benchmark used for retrieval and ranking evaluation.
+- [CommerceGEO](https://github.com/nickfast2025/CommerceGEO) - Compares recorded answers to Chinese shopping questions against product specifications and buyer constraints.
 - [HAGRID](https://github.com/project-miracl/hagrid) - Dataset for generative information seeking with source attribution.
 - [HotpotQA](https://hotpotqa.github.io/) - Multi-hop question answering benchmark for retrieval and reasoning evaluation.
 - [KILT](https://github.com/facebookresearch/KILT) - Knowledge-intensive language task benchmark for retrieval-grounded NLP systems.
