@@ -677,6 +677,11 @@
           "description": "Digital Applied guide to branded queries and AI search visibility."
         },
         {
+          "name": "Exa.ai Study: When Repeat AI Citations Overstate Reach",
+          "url": "https://www.aideploymentauthority.org/briefings/ai-citation-breadth-study",
+          "description": "AI Deployment Authority's December 2026 observational study of 300 B2B buyer questions repeated five times via Exa.ai Answer API, separating repeated citations from distinct-question breadth; Exa.ai-specific, not peer-reviewed or causal."
+        },
+        {
           "name": "Generative Engine Optimization",
           "url": "https://ahrefs.com/blog/geo-generative-engine-optimization/",
           "description": "Ahrefs guide to GEO strategy, metrics, and AI search growth."
