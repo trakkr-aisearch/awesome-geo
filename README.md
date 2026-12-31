@@ -120,6 +120,7 @@ A technical audit, a sampled AI answer, and a visibility score measure different
 - [Forzeo AI Visibility Checker](https://forzeo.com/tools/ai-visibility-checker) - Free checker for crawler access, structured data, llms.txt, and AI readability.
 - [GrowRanko AI Search Visibility Checker](https://growranko.com/tools/ai-search-visibility) - Free URL checker for AI crawler access, llms.txt, schema, and content structure.
 - [Loamly AI Visibility Checker](https://www.loamly.ai/check) - Free report that checks brand visibility across ChatGPT, Claude, Perplexity, and Gemini.
+- [OES DIGITAL AI Bot Access Checker](https://oesalgo.com/ai-bot-access-checker-hk.html) - Free, no-signup checker testing robots.txt directives and live access for major AI search and training crawlers; no paid APIs required.
 - [PromptRush AI Visibility Checker](https://www.promptrush.ai/free-ai-visibility-checker/) - Free checker for brand or domain visibility across AI answer engines.
 - [Scrunch Brand Audit](https://scrunch.com/brand-audit) - Free brand audit for AI visibility metrics and competitive analysis.
 - [SearchScore](https://searchscore.io/) - Free AI search, SEO, and conversion audit for a domain.
@@ -158,6 +159,7 @@ A proposed format for making selected content available to LLM tools. A valid fi
 - [llmstxtvalidator.dev](https://llmstxtvalidator.dev/) - Free online validator for llms.txt and related AI-readable files.
 - [Mintlify Docs llms.txt](https://www.mintlify.com/docs/llms.txt) - Example llms.txt file from Mintlify documentation.
 - [Next.js Docs llms.txt](https://nextjs.org/docs/llms.txt) - Example llms.txt file from Next.js documentation.
+- [OES DIGITAL Bilingual HK llms.txt Generator](https://oesalgo.com/llms-txt-generator-hk.html) - Free, no-signup browser generator for bilingual Traditional Chinese and English llms.txt files.
 - [Stripe Docs llms.txt](https://docs.stripe.com/llms.txt) - Example llms.txt file from Stripe developer documentation.
 - [Vercel Docs llms.txt](https://vercel.com/llms.txt) - Example llms.txt file from Vercel documentation.
 
